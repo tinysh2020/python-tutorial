@@ -57,6 +57,6 @@ hello world
 
 - [Python 数据类型](../basics/data-types.md)
 - [Python 函数](../advanced/functions.md)
-- [Python 字符串](../basics/strings.md)
+- [字符串与常用方法](../basics/string-functions.md)
 - [Python 列表](../data-type/lists.md)
 - [Python 字典](../data-type/dictionaries.md)

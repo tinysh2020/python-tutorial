@@ -31,7 +31,7 @@ npm run docs:dev
 npm run docs:build
 ```
 
-产物输出在 `.vitepress/dist/`。站点配置了 `base: /python/`，用于部署到子路径。
+产物输出在 **`.vitepress/dist/`**（`config.mts` 中 `outDir`）。站点配置了 `base: /python/`，用于部署到子路径。Ansible 部署前可在 **`.vitepress`** 下打 **`dist.tar.gz`**，或直接 **`npm run docs:pack`**。
 
 本地预览构建结果：
 
@@ -50,7 +50,13 @@ npm run docs:preview
 
 ## 部署
 
-若你使用仓库中的 Ansible 脚本，可参考 [deploy/ansible/README.md](deploy/ansible/README.md)（将构建产物打包后同步到服务器，并在现有 Nginx `haoku` 配置中挂载 `/python/`）。
+若你使用仓库中的 Ansible 脚本，可参考 [deploy/ansible/README.md](deploy/ansible/README.md)：先 **`npm run docs:build`**，再在 **`.vitepress`** 下执行 **`tar -czf dist.tar.gz dist`**，或使用 **`npm run docs:pack`**，然后 **`ansible-playbook`**（读取 **`.vitepress/dist.tar.gz`**）。
+
+**线上仍是旧页面时**，常见原因：
+
+1. **构建失败**：先本地执行 `npm run docs:build`，必须成功结束；失败时不会更新 **`.vitepress/dist/`**，不要继续上传旧包。
+2. **上传错目录**：手动上传用 **`.vitepress/dist/`** 内文件；用 Ansible 时先打成 **`.vitepress/dist.tar.gz`**（见部署说明）。
+3. **缓存**：浏览器强刷或关 CDN 缓存；Nginx 若对 HTML 做了长期缓存，可缩短 `index.html` 的缓存时间。
 
 ## 许可证
 

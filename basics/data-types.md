@@ -234,7 +234,7 @@ Python 是一种面向对象的编程语言。在 Python 中，一切事物都�
 
 ## 接下来是什么？
 
-- [Python 字符串](../basics/strings.md)
+- [字符串与常用方法](../basics/string-functions.md)
 - [Python 列表](../data-type/lists.md)
 - [Python 字典](../data-type/dictionaries.md)
 - [Python 集合](../data-type/sets.md)

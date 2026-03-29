@@ -4,6 +4,7 @@ export default defineConfig({
   title: "Python 教程",
   description: "从零到实战的 Python 学习路线",
   base: "/python/",
+  outDir: ".vitepress/dist",
   head: [
     [
       "script",
@@ -44,13 +45,15 @@ export default defineConfig({
           { text: "文档字符串", link: "/basics/docstrings" },
           { text: "语句", link: "/basics/statements" },
           { text: "数据类型", link: "/basics/data-types" },
-          { text: "类型转换", link: "/basics/type-conversion" },
           { text: "运算符", link: "/basics/operators" },
           { text: "逻辑运算符", link: "/basics/logical-operators" },
           { text: "比较运算符", link: "/basics/comparison-operators" },
           { text: "位运算符", link: "/basics/bit-operators" },
           { text: "数字", link: "/basics/numbers" },
-          { text: "字符串", link: "/basics/strings" },
+          { text: "字符串函数", link: "/basics/string-functions" },
+          { text: "capitalize() 方法", link: "/basics/capitalize-method" },
+          { text: "字符串反转", link: "/basics/reverse-string" },
+          { text: "字符串比较", link: "/basics/compare-string" },
           { text: "缩进", link: "/basics/indentation" },
         ]
       },
@@ -61,6 +64,8 @@ export default defineConfig({
           { text: "元组", link: "/data-type/tuples" },
           { text: "字典", link: "/data-type/dictionaries" },
           { text: "集合", link: "/data-type/sets" },
+          { text: "Collections", link: "/data-type/collections" },
+          { text: "列表推导式", link: "/data-type/list-comprehension"},
           { text: "循环", link: "/data-type/loops" },
         ]
       },
@@ -79,7 +84,6 @@ export default defineConfig({
           { text: "lambda 函数", link: "/advanced/lambda-function" },
           { text: "递归", link: "/advanced/recursion" },
           { text: "命名空间和变量作用域解析", link: "/advanced/namespace-and-variable-scope-resolution" },
-          { text: "生成器函数", link: "/advanced/generator-function" },
           { text: "数组", link: "/advanced/arrays" },
           { text: "self 变量", link: "/advanced/self-variable" },
           { text: "取模运算", link: "/advanced/modulo-operation" },
@@ -93,6 +97,7 @@ export default defineConfig({
         items: [
           { text: "命令行参数", link: "/extended/command-line-arguments" },
           { text: "环境变量", link: "/extended/environment-variables" },
+          { text: "*args 和 **kwargs 参数", link: "/extended/args-and-kwargs" },
           { text: "main 函数示例", link: "/extended/main-function-example" },
           { text: "yield 语句", link: "/extended/yield-statement" },
           { text: "类和对象", link: "/extended/class-and-object" },

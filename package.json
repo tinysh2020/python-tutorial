@@ -6,6 +6,7 @@
   "scripts": {
     "docs:dev": "vitepress dev .",
     "docs:build": "vitepress build .",
+    "docs:pack": "npm run docs:build && cd .vitepress && tar -czf dist.tar.gz dist",
     "docs:preview": "vitepress preview ."
   },
   "keywords": [],
