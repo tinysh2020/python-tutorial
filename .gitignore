@@ -1,0 +1,11 @@
+node_modules/
+.env
+.cookies.json
+.commented-notes.json
+.chromedriver/
+.proxy-auth-extension/
+logs/
+packed-chrome/
+dist/
+data/
+deploy/
