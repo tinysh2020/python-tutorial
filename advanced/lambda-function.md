@@ -1,4 +1,4 @@
-﻿# Python lambda 函数
+# Python lambda 函数
 
 - Python lambda 函数或 Python 匿名函数没有名称。
 - **我们可以使用lambda** [保留关键字](../basics/keywords.md) 定义匿名函数。
@@ -59,7 +59,7 @@ for num in list_numbers:
 
 **输出：**
 
-![Python lambda 函数与 map()](/python-lambda-function-with-map.png)
+![Python lambda 函数与 map()](../public/python-lambda-function-with-map.png)
 
 ## 带过滤器的 Lambda 函数()
 
@@ -76,7 +76,7 @@ for num in list_numbers:
     print(num, end=" ")
 ```
 
-![带过滤器的 Python Lambda 函数](/python-lambda-function-with-filter.png)
+![带过滤器的 Python Lambda 函数](../public/python-lambda-function-with-filter.png)
 
 ## 带有 reduce() 的 Lambda 函数
 
@@ -94,7 +94,7 @@ total = reduce(lambda x, y: x + y, list_ints)
 print(f'Sum of list_ints elements is {total}')
 ```
 
-![Python lambda 函数使用 reduce() 函数](/python-lambda-function-with-reduce.png)
+![Python lambda 函数使用 reduce() 函数](../public/python-lambda-function-with-reduce.png)
 
 ## 不带参数的 Python lambda 函数
 

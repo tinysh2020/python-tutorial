@@ -1,4 +1,4 @@
-﻿# 第一个程序：Hello World
+# 第一个程序：Hello World
 
 如果你来到这里，我猜你听说过Python编程，并且想学习它。太好了！学习任何一门新编程语言的第一步都是编写著名的“Hello World”程序。
 
@@ -14,7 +14,7 @@ print("Hello World")
 
 这是从 PyCharm IDE 执行此脚本时的输出结果。
 
-![Hello World](/pycharm-hello-world.png)
+![Hello World](../public/pycharm-hello-world.png)
 
 这是我们编写过的最简单的程序。让我们也从 Python 命令行解释器中运行它。
 
@@ -39,7 +39,7 @@ hello world
 >>>
 ```
 
-![cmd 运行 python](/cmd-run-python.png)
+![cmd 运行 python](../public/cmd-run-python.png)
 
 ## 理解 Python Hello World 程序
 

@@ -1,4 +1,4 @@
-﻿# Python if else elif 语句
+# Python if else elif 语句
 
 - Python 的 if-elif-else 语句用于编写条件流程代码。
 - 语句的顺序是 if…elif…else。
@@ -46,7 +46,7 @@ def get_capital(country):
         return None
 ```
 
-![Python If Else Elif 示例](/python-if-else-elif-example.png)
+![Python If Else Elif 示例](../public/python-if-else-elif-example.png)
 
 前面我们提到过，elif 语句是可选的。让我们来看另一个没有 elif 语句的简单例子。
 
@@ -97,7 +97,7 @@ value_true if condition else value_false
 is_positive = True if x > 0 else False
 ```
 
-![Python If Else 单行语句](/python-if-else-one-line.png)
+![Python If Else 单行语句](../public/python-if-else-one-line.png)
 
 ## 嵌套的 if-else 条件
 

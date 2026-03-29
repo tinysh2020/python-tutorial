@@ -1,4 +1,4 @@
-﻿# Python 元组
+# Python 元组
 
 - Python 元组是不可变序列。
 - 元组由以逗号分隔的值组成。
@@ -63,7 +63,7 @@ print(type(single_item_tuple))
 
 **输出：**
 
-![Python 元组示例](/python-tuple-example.png)
+![Python 元组示例](../public/python-tuple-example.png)
 
 我们可以在值后面添加逗号，创建一个包含单个元素的元组。
 
@@ -77,7 +77,7 @@ single_item_tuple = 10,
 print(type(single_item_tuple))
 ```
 
-![Python 元组包含单个元素](/python-tuple-with-single-element.png)
+![Python 元组包含单个元素](../public/python-tuple-with-single-element.png)
 
 ## 如何访问元组元素？
 
@@ -146,7 +146,7 @@ print(f'First element in tuple is {tuple_numbers[-4]}')
 
 下图展示了元组中索引的工作原理。
 
-![Python 元组索引](/python-tuple-index.png)
+![Python 元组索引](../public/python-tuple-index.png)
 
 ## 对元组进行切片
 
@@ -163,7 +163,7 @@ print(tuple_numbers[:-5])
 
 **输出：**
 
-![Python 中的元组切片](/slicing-tuple-in-python.png)
+![Python 中的元组切片](../public/slicing-tuple-in-python.png)
 
 ## 元组是不可变的
 
@@ -193,7 +193,7 @@ print(tup)
 
 输出：
 
-![Python 元组及其可变元素](/python-tuple-with-mutable-elements.png)
+![Python 元组及其可变元素](../public/python-tuple-with-mutable-elements.png)
 
 ## 删除元组
 

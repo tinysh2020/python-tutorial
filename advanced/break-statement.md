@@ -1,4 +1,4 @@
-﻿# Python break 语句
+# Python break 语句
 
 - Python 中的 break 语句用于跳出当前循环。
 - 我们不能在循环外部使用 break 语句，否则会抛出错误“ SyntaxError: 'break' outside loop ”。
@@ -8,7 +8,7 @@
 
 ## 中断语句流程图
 
-![中断语句流程图](/break-statement-flow-diagram.png)
+![中断语句流程图](../public/break-statement-flow-diagram.png)
 
 ## Python break 语句语法
 
@@ -41,7 +41,7 @@ print("Done")
 
 **输出：**
 
-![Python 的 for 循环中的 break 语句](/python-break-statement-for-loop.png)
+![Python 的 for 循环中的 break 语句](../public/python-break-statement-for-loop.png)
 
 ### 2. 在 while 循环中使用 break 语句
 
@@ -57,7 +57,7 @@ while count > 0:
 
 **输出：**
 
-![Python break 语句与 while 循环](/python-break-statement-while-loop.png)
+![Python break 语句与 while 循环](../public/python-break-statement-while-loop.png)
 
 ### 3. 嵌套循环中的 break 语句
 
@@ -75,7 +75,7 @@ for t in list_of_tuples:
 
 输出：
 
-![Python break 语句嵌套循环](/python-break-statement-nested-loop.png)
+![Python break 语句嵌套循环](../public/python-break-statement-nested-loop.png)
 
 ## 为什么Python不支持带标签的break语句？
 

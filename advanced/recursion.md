@@ -1,4 +1,4 @@
-﻿# Python 递归
+# Python 递归
 
 当一个[函数](../advanced/functions.md)调用自身时，它被称为递归函数。在本教程中，我们将学习如何编写Python递归函数。
 
@@ -50,7 +50,7 @@ print(f'Factorial of 5 = {factorial(5)}')
 
 下图显示了递归函数的执行过程。
 
-![Python递归函数示例](/python-recursion-function-example.png)
+![Python递归函数示例](../public/python-recursion-function-example.png)
 
 ### 2. 斐波那契数列
 
@@ -99,7 +99,7 @@ for i in range(10):
 # Output: 0 1 1 2 3 5 8 13 21 34 
 ```
 
-![使用递归实现 Python 斐波那契数列](/python-fibonacci-series-using-recursion.png)
+![使用递归实现 Python 斐波那契数列](../public/python-fibonacci-series-using-recursion.png)
 
 这里递归函数的代码更简洁易懂。因此，在这种情况下使用递归是合理的。
 

@@ -1,4 +1,4 @@
-﻿# Python 包导入
+# Python 包导入
 
 Python 包帮助我们管理模块和 Python 脚本。它们是普通的目录，其中包含一个初始化脚本——__init__.py。
 
@@ -44,7 +44,7 @@ $ tree
 $ 
 ```
 
-![Python 包结构](/python-packages.png)
+![Python 包结构](../public/python-packages.png)
 
 ### 2. 向软件包添加模块
 
@@ -92,7 +92,7 @@ $ tree
 $ 
 ```
 
-![向 Python 包添加模块](/adding-modules-to-python-package.png)
+![向 Python 包添加模块](../public/adding-modules-to-python-package.png)
 
 ### 3. 从包中导入模块
 
@@ -125,7 +125,7 @@ print(math.add(10, 20))
 print(str_utils.reverse("ABC"))
 ```
 
-![在 Python 中导入包模块](/importing-package-module-in-python.png)
+![在 Python 中导入包模块](../public/importing-package-module-in-python.png)
 
 我们还可以使用以下语法导入模块：
 
@@ -143,7 +143,7 @@ print(math.add(10, 20))
 print(str_utils.reverse("ABC"))
 ```
 
-![Python 从包导入模块](/python-from-package-import-module.png)
+![Python 从包导入模块](../public/python-from-package-import-module.png)
 
 ### 4. 从包中导入 *
 
@@ -193,7 +193,7 @@ utilities.strings package initialized
 CBA
 ```
 
-![Python 包初始化文件所有模块列表](/python-package-init-file-all-modules-list.png)
+![Python 包初始化文件所有模块列表](../public/python-package-init-file-all-modules-list.png)
 
 请注意，在初始化和导入包时，__init__.py 中的 Python 代码会首先执行。
 

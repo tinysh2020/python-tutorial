@@ -1,4 +1,4 @@
-﻿# Python input() 函数
+# Python input() 函数
 
 - 可以使用内置函数 input() 读取 Python 用户从键盘输入的内容。
 - 用户输入的内容会被读取为字符串，并可以赋值给一个变量。
@@ -28,7 +28,7 @@ print(f'You entered {value}')
 
 **输出：**
 
-![Python 用户输入](/python-user-input.png)
+![Python 用户输入](../public/python-user-input.png)
 
 ## 用户输入的值是什么类型？
 
@@ -69,7 +69,7 @@ print(f'You entered {value} and its square is {value ** 2}')
 
 **输出：**
 
-![Python 用户输入整数](/python-user-input-integer.png)
+![Python 用户输入整数](../public/python-user-input-integer.png)
 
 ## Python 用户输入和 EOFError 示例
 
@@ -119,7 +119,7 @@ else:
 
 以下是上述程序执行后的示例输出。
 
-![Python 用户输入选择](/python-user-input-choice.png)
+![Python 用户输入选择](../public/python-user-input-choice.png)
 
 ## 关于 Python raw_input() 函数的简要说明
 

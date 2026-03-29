@@ -55,7 +55,7 @@ print("division =", floor_division)  # 2
 
 **输出：**
 
-![Python算术运算符](/python-arithmetic-operators.png)
+![Python算术运算符](../public/python-arithmetic-operators.png)
 
 Python 支持字符串的加法和乘法运算符。
 
@@ -100,7 +100,7 @@ print(f'less than or equal to = {x <= y}')
 
 **输出：**
 
-![Python比较运算符](/python-comparison-operators.png)
+![Python比较运算符](../public/python-comparison-operators.png)
 
 这些运算符也适用于字符串。如果一个字符串在字典序上位于另一个字符串之后，则认为该字符串大于后者。例如，按字典序比较，“Hi”大于“Hello”。
 
@@ -159,7 +159,7 @@ print(f'not {b1} = {not b1}')
 
 **输出：**
 
-![Python逻辑运算符](/python-logical-operators.png)
+![Python逻辑运算符](../public/python-logical-operators.png)
 
 ## 5. 赋值运算符
 
@@ -229,7 +229,7 @@ if 'a' not in my_str:
     print(f'a is not present in {my_str}')
 ```
 
-![Python成员运算符](/python-membership-operators.png)
+![Python成员运算符](../public/python-membership-operators.png)
 
 ## 7. 身份运算符
 

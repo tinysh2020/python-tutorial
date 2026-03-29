@@ -1,4 +1,4 @@
-﻿# Python 数据类型
+# Python 数据类型
 
 Python 是一种面向对象的编程语言。Python 中的每个变量都是某个类的实例。Python 预定义了许多数据类型。我们也可以创建自己的类来定义自定义数据类型。
 
@@ -20,7 +20,7 @@ i = 10
 print(type(i))
 ```
 
-![Python 数据类型](/python-data-types.png)
+![Python 数据类型](../public/python-data-types.png)
 
 让我们来看一些Python数据类型的例子。
 
@@ -67,7 +67,7 @@ i = 1 + 2j
 print(type(i))
 ```
 
-![Python 数字数据类型](/python-numbers-data-types.png)
+![Python 数字数据类型](../public/python-numbers-data-types.png)
 
 ## Python 元组数据类型
 
@@ -183,7 +183,7 @@ d = Data()
 print(type(d))
 ```
 
-![Python 自定义数据类型](/python-custom-data-type.png)
+![Python 自定义数据类型](../public/python-custom-data-type.png)
 
 ## Python 函数有数据类型吗？
 

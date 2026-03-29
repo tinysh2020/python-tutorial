@@ -32,7 +32,7 @@ print(message)
 print(math_result)
 ```
 
-![Python 语句](/python-statements.png)
+![Python 语句](../public/python-statements.png)
 
 Python 支持在圆括号 ( )、方括号 [ ] 和花括号 { } 内进行多行续写。方括号用于列表对象，花括号用于字典对象。圆括号可用于表达式、元组和字符串。
 

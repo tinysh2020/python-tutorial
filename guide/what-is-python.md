@@ -4,11 +4,11 @@ Python 是一种简洁优雅的编程语言。它易于学习，语法也简单�
 
 根据谷歌趋势的数据，Python 在美国的受欢迎程度已经超过了 Java。在过去几年里，人们对 Python 的兴趣超过了对 Java 编程语言的兴趣。
 
-![Python vs Java](/python-vs-java.png)
+![Python vs Java](../public/python-vs-java.png)
 
 注：如果您查看谷歌趋势的全球统计数据，会发现 Java 和 Python 的受欢迎程度几乎相同。然而，自 2016 年以来，人们对 Python 的兴趣增长迅速。
 
-![Python受欢迎程度](/google-trends-python-worldwide.png)
+![Python受欢迎程度](../public/google-trends-python-worldwide.png)
 
 # Python的历史
 

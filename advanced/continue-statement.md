@@ -9,7 +9,7 @@
 
 ## continue语句的流程图
 
-![Python continue语句流程图](/continue-statement-flow-diagram.png)
+![Python continue语句流程图](../public/continue-statement-flow-diagram.png)
 
 ## Python continue 语句语法
 
@@ -42,7 +42,7 @@ print("Done")
 
 **输出：**
 
-![Python 循环语句 continue](/python-continue-statement-for-loop.png)
+![Python 循环语句 continue](../public/python-continue-statement-for-loop.png)
 
 ### 2. 在 while 循环中使用 continue 语句
 
@@ -61,7 +61,7 @@ while count > 0:
 
 **输出：**
 
-![Python continue 语句 while 循环](/python-continue-statement-while-loop.png)
+![Python continue 语句 while 循环](../public/python-continue-statement-while-loop.png)
 
 ### 3. 嵌套循环中的 continue 语句
 
@@ -88,7 +88,7 @@ for t in list_of_tuples:
 
 **输出：**
 
-![Python 循环语句（嵌套循环）](/continue-statement-with-nested-loop.png)
+![Python 循环语句（嵌套循环）](../public/continue-statement-with-nested-loop.png)
 
 ## 为什么Python不支持带标签的continue语句？
 

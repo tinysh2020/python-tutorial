@@ -1,4 +1,4 @@
-﻿# Python 注释
+# Python 注释
 
 注释是任何程序不可或缺的一部分。每种编程语言都提供了添加注释的方法。Python 的注释系统非常简单易用。在本指南中，我们将学习 Python 中的注释。注释为开发人员提供了有关代码的有用信息。
 
@@ -29,7 +29,7 @@ def add(x, y):
     return x+y
 ```
 
-![Python 注释](/python-comments.png)
+![Python 注释](../public/python-comments.png)
 
 ### 3. 类的注释
 
@@ -58,7 +58,7 @@ class StringUtils:
         print(s)
 ```
 
-![Python 多行注释](/python-multiline-comment.png)
+![Python 多行注释](../public/python-multiline-comment.png)
 
 ## 使用 Python 文档字符串作为多行注释
 
@@ -83,7 +83,7 @@ print(foo.__doc__)
 print(Data.__doc__)
 ```
 
-![Python 文档字符串注释](/python-docstrings.png)
+![Python 文档字符串注释](../public/python-docstrings.png)
 
 ## 使用文档字符串来指定长的多行注释是否是个好主意？
 

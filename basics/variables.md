@@ -1,4 +1,4 @@
-﻿# Python 变量
+# Python 变量
 
 在 Python 中，变量是用于在程序中引用值的标识符。变量包含对象的内存地址。它们允许 Python 程序访问其他对象，调用它们的函数或执行其他操作。
 
@@ -187,7 +187,7 @@ foo()
 print(foo_var)
 ```
 
-![print 打印局部变量](/python-local-variable-scope.png)
+![print 打印局部变量](../public/python-local-variable-scope.png)
 
 - `print()`函数内部可以`foo()`访问该变量，`foo_var`因为它位于该函数的作用域内。
 - `print()`函数外部无法`foo()`访问该变量，`foo_var`因为它超出了该变量的作用域。

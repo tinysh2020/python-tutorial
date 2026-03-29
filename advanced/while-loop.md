@@ -1,4 +1,4 @@
-﻿# Python while 循环
+# Python while 循环
 
 - Python while 循环用于重复执行一段代码，直到指定的条件为假为止。
 - 当我们不知道代码块需要执行多少次时，可以使用 while 循环。
@@ -18,7 +18,7 @@ while condition:
 ```
 
 ## while循环流程图
-![while 循环流程图](/flow-chart-while-loop.jpg)
+![while 循环流程图](../public/flow-chart-while-loop.jpg)
 
 ## Python while 循环示例
 
@@ -35,7 +35,7 @@ print_msg(3, "Hello World")
 
 **输出：**
 
-![Python while 循环示例](/python-while-loop-example.png)
+![Python while 循环示例](../public/python-while-loop-example.png)
 
 ## while 循环并带有 break 语句
 
@@ -55,7 +55,7 @@ while True:
 
 以下是该程序一次示例运行的输出结果。
 
-![Python while 循环和 break 语句](/python-while-loop-example.png)
+![Python while 循环和 break 语句](../public/python-while-loop-example.png)
 
 ## Python while 循环和 continue 语句
 
@@ -106,7 +106,7 @@ else:
 
 **输出：**
 
-![Python while 循环和 else 块](/python-while-loop-with-else-block.png)
+![Python while 循环和 else 块](../public/python-while-loop-with-else-block.png)
 
 让我们看看当 while 循环因错误而终止时会发生什么。
 
@@ -134,7 +134,7 @@ Traceback (most recent call last):
 ValueError
 ```
 
-![While 循环 Else 报错](/while-loop-else-with-error.png)
+![While 循环 Else 报错](../public/while-loop-else-with-error.png)
 
 让我们修改程序，使其跳出 while 循环。
 

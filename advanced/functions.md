@@ -1,4 +1,4 @@
-﻿# Python 函数
+# Python 函数
 
 在 Python 中，函数是一段带有名称的代码块。我们可以通过函数名调用它，函数块内的代码将被执行。函数名不能使用保留关键字。函数名必须遵循Python 标识符的定义规则。
 
@@ -30,7 +30,7 @@ def add(x, y):
 def function_name(arguments):
     # code statements
 ```
-![Python函数](/python-functions.png)
+![Python函数](../public/python-functions.png)
 
 ## 在 Python 中调用函数
 

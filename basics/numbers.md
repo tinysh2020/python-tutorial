@@ -1,4 +1,4 @@
-﻿# Python 数字
+# Python 数字
 
 - 数字用于在程序中存储数值。
 - Python 支持三种类型的数字——整数、浮点数和复数。
@@ -31,7 +31,7 @@ print(type(z))
 
 **输出：**
 
-![Python 数字](/python-numbers.png)
+![Python 数字](../public/python-numbers.png)
 
 ### 1. 整数
 
@@ -77,7 +77,7 @@ String 类提供了 __int__() 方法，所以我们可以使用 int() 方法轻�
 
 如果对象没有实现 __int__() 方法，则 int() 函数会抛出 TypeError 异常。
 
-![Python 整数类型错误](/python-int-typeerror.png)
+![Python 整数类型错误](../public/python-int-typeerror.png)
 
 通常，整数是以 10 为基数定义的。但是，我们也可以用二进制、八进制和十六进制格式来定义它们。
 
@@ -237,7 +237,7 @@ print(type(c))
 
 **输出：**
 
-![Python 复数](/python-complex-number.png)
+![Python 复数](../public/python-complex-number.png)
 
 我们还可以将字符串转换为复数。实部和虚部之间不应该有任何空格。
 

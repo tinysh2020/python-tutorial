@@ -100,7 +100,7 @@ def read_csv_file(file):
     pass
 ```
 
-![Python Pass 语句](/python-pass-statement.png)
+![Python Pass 语句](../public/python-pass-statement.png)
 
 我们可以继续进行实施。第三方代码已知晓我们将要实现的功能和方法，因此他们可以继续进行他们的实现。
 

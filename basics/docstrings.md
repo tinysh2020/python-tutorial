@@ -1,4 +1,4 @@
-﻿# Python 文档字符串
+# Python 文档字符串
 
 Python 文档字符串（Document String）是一个字符串字面量，它是模块、函数、类或方法中的第一个语句。
 
@@ -65,7 +65,7 @@ Functions: multiply(a, b)
 print(multiply.__doc__)
 ```
 
-![Python 文档字符串示例](/python-docstring-example-function.png)
+![Python 文档字符串示例](../public/python-docstring-example-function.png)
 
 ### 2. 访问 Python 类和方法文档字符串
 
@@ -77,7 +77,7 @@ print(Employee.__init__.__doc__)
 print(Employee.print.__doc__)
 ```
 
-![Python 类方法文档字符串注释示例](/python-class-method-docstring-example.png)
+![Python 类方法文档字符串注释示例](../public/python-class-method-docstring-example.png)
 
 ### 3. 访问 Python 模块文档字符串
 
